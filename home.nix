@@ -18,7 +18,6 @@
     # herdr's worker backend refuses to spawn without jq, and firstmate's
     # status summaries use it; it is a hard dependency, not a convenience.
     jq
-    claude-code
   ];
 
   # Writable per-user bin dirs outside the Nix store. ~/.local/bin holds
